@@ -1,0 +1,3 @@
+sample	total_reads	mapped_pct	properly_paired_pct	duplicate_pct	mean_insert_size	mean_depth_chr17
+tumor	4888752	98.21	96.67	12.97	164.6	3.81
+normal	3972243	97.69	95.43	14.31	176.4	3.03

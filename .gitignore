@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+*.log
+*_raw.json
+ref/
+resources/
+raw_bams/
+fastq/
+bam/
+mutect2/

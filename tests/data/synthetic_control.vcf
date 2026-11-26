@@ -1,0 +1,14 @@
+##fileformat=VCFv4.2
+##source=SYNTHETIC_test_data_not_a_sample
+##contig=<ID=chr7>
+##contig=<ID=chr12>
+##contig=<ID=chr17>
+##FORMAT=<ID=AF,Number=A,Type=Float,Description="AF">
+##FORMAT=<ID=AD,Number=R,Type=Integer,Description="AD">
+##FORMAT=<ID=DP,Number=1,Type=Integer,Description="DP">
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	HCC1143_tumor
+chr7	55191822	.	T	G	.	PASS	.	AF:AD:DP	0.5:50,50:100
+chr7	140753336	.	A	T	.	PASS	.	AF:AD:DP	0.5:50,50:100
+chr12	25245351	.	C	A	.	PASS	.	AF:AD:DP	0.5:50,50:100
+chr17	7674220	.	C	T	.	PASS	.	AF:AD:DP	0.5:50,50:100
+chr17	7674892	.	T	C	.	PASS	.	AF:AD:DP	0.5:50,50:100

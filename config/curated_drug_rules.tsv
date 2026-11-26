@@ -1,0 +1,4 @@
+gene	protein_change	tumor_type	drug	level	source	verified
+EGFR	p.Leu858Arg	non-small cell lung cancer	osimertinib	A	EID11219	yes
+BRAF	p.Val600Glu	melanoma	dabrafenib+trametinib	B	EID6178	yes
+KRAS	p.Gly12Cys	non-small cell lung cancer	sotorasib	A	EID9431	yes

@@ -1,0 +1,20 @@
+qc/normal.flagstat.txt:3880475 + 0 mapped (97.69% : N/A)
+qc/normal.flagstat.txt:3880190 + 0 primary mapped (97.69% : N/A)
+qc/normal.flagstat.txt:3790490 + 0 properly paired (95.43% : N/A)
+qc/tumor.flagstat.txt:4801108 + 0 mapped (98.21% : N/A)
+qc/tumor.flagstat.txt:4800834 + 0 primary mapped (98.21% : N/A)
+qc/tumor.flagstat.txt:4725632 + 0 properly paired (96.67% : N/A)
+sample	contamination	error
+HCC1143_tumor	0.011554161541268787	0.0021421844176268273
+TOTAL 185
+PASS 33
+    101 weak_evidence
+     63 normal_artifact
+     47 contamination
+     37 strand_bias
+     23 haplotype
+     23 base_qual
+     20 panel_of_normals
+     18 map_qual
+HCC1143_normal AF=0.021 AD=50,0
+HCC1143_tumor AF=0.985 AD=0,69
