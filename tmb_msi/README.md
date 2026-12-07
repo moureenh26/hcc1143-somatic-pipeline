@@ -26,7 +26,7 @@ cBioPortal study `ucec_tcga_pan_can_atlas_2018` (529 samples; 515 with both TMB 
 | Not MSI-H, TMB-low | 314 | 2 |
 
 ## TMB check (20 samples)
-Published TMB matches nonsynonymous count divided by about 29.4 Mb (median). One sample, TCGA-BK-A4ZD-01, gave 14.4 Mb; not yet explained.
+Published TMB matches nonsynonymous count divided by about 29.4 Mb (median). One sample, TCGA-BK-A4ZD-01, gave 14.4 Mb. Its published TMB (4.73) implies 142 mutations at 30 Mb, but its MUTATION_COUNT is 70. Cause unknown.
 
 ## Limitations
 - TMB and MSI scores are cBioPortal's published values, not calculated here
