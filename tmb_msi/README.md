@@ -10,6 +10,7 @@ cBioPortal study `ucec_tcga_pan_can_atlas_2018` (529 samples; 515 with both TMB 
     python tmb_msi/02_tmb_vs_msi.py
     python tmb_msi/03_pole_check.py
     python tmb_msi/04_pole_by_group.py
+    python tmb_msi/05_compute_tmb.py
 
 ## Definitions
 - TMB-high: 13 mutations/Mb or more
@@ -23,6 +24,9 @@ cBioPortal study `ucec_tcga_pan_can_atlas_2018` (529 samples; 515 with both TMB 
 | MSI-H, TMB-low | 37 | 0 |
 | Not MSI-H, TMB-high | 40 | 37 |
 | Not MSI-H, TMB-low | 314 | 2 |
+
+## TMB check (20 samples)
+Published TMB matches nonsynonymous count divided by about 29.4 Mb (median). One sample, TCGA-BK-A4ZD-01, gave 14.4 Mb; not yet explained.
 
 ## Limitations
 - TMB and MSI scores are cBioPortal's published values, not calculated here
