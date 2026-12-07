@@ -12,7 +12,7 @@ FASTQ (reverted from tutorial BAMs) → BWA-MEM → MarkDuplicates → Mutect2 (
     bash scripts/01_run_somatic_pipeline.sh
     pytest -q tests
 
-Checked 29 Nov 2026: from a fresh clone in a new conda environment, the tests and `01_run_somatic_pipeline.sh` reproduced the results below, using input files copied from an earlier download. A complete run of `00_download_data.sh` has not succeeded yet.
+Checked from fresh clones. 29 Nov 2026: tests and pipeline ran in a new conda environment on previously downloaded inputs. 7 Dec 2026: `00_download_data.sh` completed, and the pipeline run on those files gave the same alignment metrics, record, PASS and tier counts as below.
 
 ## Results
 | Sample | Mapped | Properly paired | Duplicates |
@@ -43,4 +43,3 @@ A synthetic 5-variant control (not patient data) checks tier assignment, and tha
 - No ClinVar or population-frequency columns in the output table; gnomAD is used only inside Mutect2
 - Annotation needs internet access and may change with Ensembl releases
 
-Built with AI assistance (Claude); I ran each step and checked the output.
