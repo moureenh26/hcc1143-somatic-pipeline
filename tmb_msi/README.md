@@ -29,4 +29,4 @@ cBioPortal study `ucec_tcga_pan_can_atlas_2018` (529 samples; 515 with both TMB 
 - The FDA TMB cutoff applies to authorized tests, not directly to these exome values
 - POLE variants were not checked for pathogenicity; this shows association, not cause
 
-Built with AI assistance (Claude); I ran each step and checked the output.
+Developed with AI assistance.
